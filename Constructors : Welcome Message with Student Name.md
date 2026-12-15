@@ -12,8 +12,17 @@ To write a Python program that creates a **Student** class with a **default cons
 
 ## 🧾 Program
 
-Add code here
+```
+Enter student name: Saran
+This is non-parameterized constructor
+Welcome Saran
+```
 
 ## Output
-
+```
+Enter student name: Saran
+This is non-parameterized constructor
+Welcome Saran
+```
 ## Result
+Thus, the Python program to create a Student class with a default constructor and display a welcome message was executed successfully.
